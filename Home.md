@@ -1,4 +1,4 @@
-#Roadmap
+# Roadmap
 
 ## Events
 We need a way for churches to manage events and provide multiple event calendars.
@@ -48,3 +48,14 @@ We need real-time notifications across the authenticated portions of all apps an
 ### Push notifications
 * If you install the B1Mobile app, you should have the option to receive push notifications (opted-in by default)
 * Only a single push notification should be sent, until you view notifications from either the app or web site no more push notifications will be sent.
+
+## Internationalization
+We need to support other languages.
+* Each church should select what language to use for their apps.
+* All of the labels, error messages and other built in text will appear in that language.
+* Any user entered content will appear in the language it's entered.  We will not attempt to auto-translate it.
+* I don't think end users need the ability to select language, just churches.  Otherwise content will end up being a mix-match.
+* We'll need to replace all text like "Welcome to Chums" with some type of variable like `localText.chums.welcome`.
+* Provide a single file (ideally JSON) for each language/app combination to define the text values of these variables.  `chums.en.json` and `chums.es.json` for example.
+* We need to make sure we have some kind of intellisense for the code so we don't mess up these labels.
+* Later we need to look into other currencies for donations, but that won't be part of this stage.
