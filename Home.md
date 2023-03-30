@@ -1,10 +1,12 @@
-# Events
+#Roadmap
+
+## Events
 We need a way for churches to manage events and provide multiple event calendars.
 * Events will be tied to a group.  Group leaders have access to manage all events for that group.
 * We will have single events, recurring events and exceptions to those recurring events.
 * Events can have visibility settings of public of members only.
 
-## Calendars
+### Calendars
 * We need to create a calendar component for displaying events (react-big-calendar)
 * This calendar will be shown on the group details page on B1
 * We also need a version for the page admin that can be dropped on any page and configured for any group.
@@ -13,7 +15,7 @@ We need a way for churches to manage events and provide multiple event calendars
   * A description with markdown.
   * A comments section.
 
-## Curated Calendars
+### Curated Calendars
 * Admins should be able to create CuratedCalendars that combine events from multiple groups.
 * Some examples would be a whole church calendar, a youth group calendar, or a small group calendar.
 * It works like a playlist.  The events are still "owned" by the groups, but can be added to this curated list.
@@ -24,7 +26,7 @@ We need a way for churches to manage events and provide multiple event calendars
 * The StreamingServiceTimes should eventually become Events instead.
 
 
-# News Feed
+## News Feed
 When users log into B1 the first screen they should see (unless a church decides otherwise) is a news feed.
 * The things that will show up here are any conversations from groups they are part of and any events from their groups or from the master curratedCalendar.
 * The list should be sorted by lastUpdated.  If someone posts a comment on a conversation or event, it'll be bumped to the top.
@@ -33,3 +35,16 @@ When users log into B1 the first screen they should see (unless a church decides
 * There are no user-level posts like a social network.  Just group conversations and events.
 * New conversations and events are not created from the feed.  Those are done from the group pages.
 * Comments are just text, no photos or video.
+
+## Notifications
+We need real-time notifications across the authenticated portions of all apps and the mobile app.
+* There should be an alert bell with a count showing what notifications there are.
+* It should receive push notifications and not be dependent on a page refresh.
+* Ideally, I'd like a single system for all push notifications, including the live stream chat.
+* Ideally, I'd like for updates to happen real-time in various app components too.  For example when a new comment is left on a post you're viewing.
+* If a additional events of the same type happens (5 additional comments on a post) and you haven't acknowledge the first notification, it should not register additional notifications.
+* You should be notified of new posts/events to groups you belong to and new comment on conversations you have participated in.
+
+### Push notifications
+* If you install the B1Mobile app, you should have the option to receive push notifications (opted-in by default)
+* Only a single push notification should be sent, until you view notifications from either the app or web site no more push notifications will be sent.
