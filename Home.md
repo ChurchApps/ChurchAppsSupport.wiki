@@ -28,8 +28,11 @@ We need a way for churches to manage events and provide multiple event calendars
 
 ## News Feed
 When users log into B1 the first screen they should see (unless a church decides otherwise) is a news feed.
-* The things that will show up here are any conversations from groups they are part of and any events from their groups or from the master curratedCalendar.
-* The list should be sorted by lastUpdated.  If someone posts a comment on a conversation or event, it'll be bumped to the top.
+* The things that will show up here are:
+1. Any conversations from groups they are part of
+2. Any events from their groups or from a curratedCalendar for that church.
+3. Any open tasks where they are the creator, associated with person, or assigned to person.
+* We will need some kind of weighting system for the sort order.  lastUpdated will be the primary sorting mechanism.  If someone posts a comment on a conversation or event, it'll be bumped to the top.  However, a calendar event that is happening tomorrow should also have high importance, even if no one has commented on it in a while.
 * Users should be able to comment directly from this feed.
 * The behavior in general would be similar to facebook.
 * There are no user-level posts like a social network.  Just group conversations and events.
