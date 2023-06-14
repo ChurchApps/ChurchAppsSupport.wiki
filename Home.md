@@ -54,6 +54,7 @@ We need real-time notifications across the authenticated portions of all apps an
 
 ## Internationalization
 We need to support other languages.
+* Look into https://www.i18next.com/ for this.  I'm not certain it's the right solution, but looks likely.  It's built into Android as well.
 * Each church should select what language to use for their apps.
 * All of the labels, error messages and other built in text will appear in that language.
 * Any user entered content will appear in the language it's entered.  We will not attempt to auto-translate it.
