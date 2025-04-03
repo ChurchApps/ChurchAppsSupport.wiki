@@ -63,3 +63,12 @@ We need to support other languages.
 * Provide a single file (ideally JSON) for each language/app combination to define the text values of these variables.  `chums.en.json` and `chums.es.json` for example.
 * We need to make sure we have some kind of intellisense for the code so we don't mess up these labels.
 * Later we need to look into other currencies for donations, but that won't be part of this stage.
+
+## Develop a background check integration that supports multiple providers, starting with Protect My Ministry, while allowing for scalability to accommodate additional providers in the future.
+
+Current Status:
+	•	Protect My Ministry has granted access to their API.
+	•	No official development support from the provider.
+	•
+[PMM Integration One-Pager.pdf](https://github.com/user-attachments/files/19593394/PMM.Integration.One-Pager.pdf)
+	API documentation is available for implementation.
